@@ -1,0 +1,11 @@
+node_modules/
+apps/*/node_modules/
+dist/
+apps/*/dist/
+.tools/
+*.tsbuildinfo
+apps/*/vite.config.js
+apps/*/vite.config.d.ts
+.env
+.env.*
+!.env.example

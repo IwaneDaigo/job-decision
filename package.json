@@ -1,0 +1,11 @@
+{
+  "name": "job-decision-mvp",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev:web": "pnpm --filter @job-decision/web dev",
+    "build:web": "pnpm --filter @job-decision/web build",
+    "preview:web": "pnpm --filter @job-decision/web preview"
+  }
+}
