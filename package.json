@@ -5,7 +5,11 @@
   "packageManager": "pnpm@9.15.9",
   "scripts": {
     "dev:web": "pnpm --filter @job-decision/web dev",
+    "dev:server": "pnpm --filter @job-decision/server dev",
+    "dev": "pnpm run dev:web & pnpm run dev:server",
     "build:web": "pnpm --filter @job-decision/web build",
-    "preview:web": "pnpm --filter @job-decision/web preview"
+    "build:server": "pnpm --filter @job-decision/server build",
+    "preview:web": "pnpm --filter @job-decision/web preview",
+    "typecheck": "pnpm -r typecheck"
   }
 }

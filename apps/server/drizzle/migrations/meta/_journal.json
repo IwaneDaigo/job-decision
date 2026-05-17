@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1779003995428,
+      "tag": "0000_late_bruce_banner",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1779005700200,
+      "tag": "0001_add_self_analysis_fields",
+      "breakpoints": true
+    }
+  ]
+}
